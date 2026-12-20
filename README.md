@@ -49,3 +49,9 @@ The initial assessment identified critical business-logic vulnerabilities, prima
 Following a thorough remediation phase, the application has been fundamentally hardened. By enforcing strict Row and Column Level Security in the database, migrating critical logic to Server Actions, implementing global Rate Limiting, and enforcing strict input validation, the Campion Calisthenics platform now meets highly demanding academic and enterprise security standards. 
 
 The system is definitively **Production-Ready**.
+
+---
+
+## Author
+
+Assessment & hardening by **Alexandru Mocanu** ([Mocanu Security & Dev](https://mocanusecdev.eu)).
